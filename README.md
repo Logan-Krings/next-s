@@ -1,1 +1,1 @@
-# next-s
+# next-js
